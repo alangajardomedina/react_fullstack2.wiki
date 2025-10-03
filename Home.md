@@ -1,0 +1,1 @@
+npm install: comando para recargar todas las dependencias del proyecto
